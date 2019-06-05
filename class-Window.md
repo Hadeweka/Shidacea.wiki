@@ -1,6 +1,8 @@
-## Window class
+The window class provides the main game window.
 
-The window class provides the main game window, with the title `title`. The size of the window can be defined using the parameters `width` and `height`. Fullscreen can be activated by setting `fullscreen` as `true`.
+## new
+
+Creates a window with the title `title`. The size of the window can be defined using the parameters `width` and `height`. Fullscreen can be activated by setting `fullscreen` as `true`.
 
 ```ruby
 w = Window.new(title, width, height, fullscreen = false)
