@@ -1,6 +1,6 @@
 The window class provides the main game window.
 
-## new
+### new
 
 Creates a window with the title `title`. The size of the window can be defined using the parameters `width` and `height`. Fullscreen can be activated by setting `fullscreen` as `true`.
 
